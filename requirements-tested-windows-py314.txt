@@ -1,0 +1,9 @@
+# Exact versions used for the included test report on Windows / Python 3.14.
+# For other Python versions/platforms, use requirements.txt instead.
+cffi==2.1.1
+mss==10.2.0
+numpy==2.5.5
+opencv-python==4.14.0.94
+pillow==12.3.0
+pycparser==3.12
+sounddevice==0.5.6
