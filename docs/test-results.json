@@ -1,0 +1,370 @@
+{
+  "python": "3.14.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "total": 60,
+  "seconds": 10.147,
+  "passed": true,
+  "results": [
+    {
+      "test": "tests.test_device_errors.DeviceErrorTests.test_F33_camera_denied_keeps_app_alive_and_releases",
+      "status": "PASS",
+      "seconds": 0.0357,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_device_errors.DeviceErrorTests.test_F33_microphone_denied_is_reported",
+      "status": "PASS",
+      "seconds": 0.0006,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_device_errors.DeviceErrorTests.test_F71_microphone_stream_is_closed_on_exit",
+      "status": "PASS",
+      "seconds": 0.0001,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_end_to_end.EndToEndTests.test_F31_F32_F61_four_python_sessions",
+      "status": "PASS",
+      "seconds": 0.635,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_media.MediaTests.test_F23_remove_media_resources",
+      "status": "PASS",
+      "seconds": 0.0024,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_media.MediaTests.test_F31_decode_real_jpeg",
+      "status": "PASS",
+      "seconds": 0.0019,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_media.MediaTests.test_F37_active_speaker",
+      "status": "PASS",
+      "seconds": 0.0002,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_media.MediaTests.test_F61_screen_jpeg",
+      "status": "PASS",
+      "seconds": 0.0041,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_media.MediaTests.test_audio_jitter_queue_is_bounded",
+      "status": "PASS",
+      "seconds": 0.0009,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_media.MediaTests.test_reject_corrupt_jpeg",
+      "status": "PASS",
+      "seconds": 0.0357,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_media.MediaTests.test_reject_oversized_resolution",
+      "status": "PASS",
+      "seconds": 0.0039,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_media.MediaTests.test_reject_unknown_participant",
+      "status": "PASS",
+      "seconds": 0.0012,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_F11_persian_name",
+      "status": "PASS",
+      "seconds": 0.0001,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_F13_normalize",
+      "status": "PASS",
+      "seconds": 0.0001,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_F14_bad_codes",
+      "status": "PASS",
+      "seconds": 0.0002,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_F14_bad_names",
+      "status": "PASS",
+      "seconds": 0.0001,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_bad_control",
+      "status": "PASS",
+      "seconds": 0.0001,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_bounded_fragment_cache",
+      "status": "PASS",
+      "seconds": 0.0043,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_control_round_trip",
+      "status": "PASS",
+      "seconds": 0.0001,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_control_size_limit",
+      "status": "PASS",
+      "seconds": 0.0002,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_duplicate_audio_and_sequence_wrap",
+      "status": "PASS",
+      "seconds": 0.0,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_fragment_loss_and_late_frame",
+      "status": "PASS",
+      "seconds": 0.0,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_fragment_reorder",
+      "status": "PASS",
+      "seconds": 0.0,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_invalid_audio_length",
+      "status": "PASS",
+      "seconds": 0.0,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_rate_limit",
+      "status": "PASS",
+      "seconds": 0.0,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_registration",
+      "status": "PASS",
+      "seconds": 0.0,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_protocol.ProtocolTests.test_udp_bad_header",
+      "status": "PASS",
+      "seconds": 0.0001,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_reconnect.ReconnectTests.test_F73_client_recovers_without_duplicate",
+      "status": "PASS",
+      "seconds": 0.8556,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_reconnect.ReconnectTests.test_F73_server_restart_recovers",
+      "status": "PASS",
+      "seconds": 0.834,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F11_F21_join_snapshot",
+      "status": "PASS",
+      "seconds": 0.0701,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F14_F32_capacity_four",
+      "status": "PASS",
+      "seconds": 0.1082,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F14_duplicate_name_case_insensitive",
+      "status": "PASS",
+      "seconds": 0.0412,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F14_invalid_join",
+      "status": "PASS",
+      "seconds": 0.0248,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F15_F71_room_cleanup",
+      "status": "PASS",
+      "seconds": 0.0315,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F22_F23_presence_join_leave",
+      "status": "PASS",
+      "seconds": 0.0571,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F24_invalid_resume_cannot_hijack",
+      "status": "PASS",
+      "seconds": 0.066,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F24_resume_replaces_connection",
+      "status": "PASS",
+      "seconds": 0.0505,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F31_four_way_udp_relay",
+      "status": "PASS",
+      "seconds": 0.2373,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F42_state_visibility",
+      "status": "PASS",
+      "seconds": 0.059,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F51_F53_chat_literal_and_timestamp",
+      "status": "PASS",
+      "seconds": 0.0624,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F52_chat_limit",
+      "status": "PASS",
+      "seconds": 0.042,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F54_large_history_uses_bounded_messages",
+      "status": "PASS",
+      "seconds": 0.0988,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F62_screen_stop",
+      "status": "PASS",
+      "seconds": 0.0448,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F63_screen_lock_and_release_on_exit",
+      "status": "PASS",
+      "seconds": 0.0692,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F72_heartbeat_removes_silent_peer",
+      "status": "PASS",
+      "seconds": 2.0695,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_F72_ping_keeps_peer_alive",
+      "status": "PASS",
+      "seconds": 2.5143,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_bandwidth_and_pending_queue_bounded",
+      "status": "PASS",
+      "seconds": 0.0961,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_degraded_network_delay",
+      "status": "PASS",
+      "seconds": 0.233,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_degraded_network_total_loss",
+      "status": "PASS",
+      "seconds": 0.2836,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_invalid_state",
+      "status": "PASS",
+      "seconds": 0.0456,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_oversized_control_and_rate_limits",
+      "status": "PASS",
+      "seconds": 0.0749,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_room_isolation",
+      "status": "PASS",
+      "seconds": 0.0697,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_udp_cross_room_isolation",
+      "status": "PASS",
+      "seconds": 0.2709,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_server.ServerTests.test_udp_forged_token_and_mute_rejected",
+      "status": "PASS",
+      "seconds": 0.2438,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_ui.UITests.test_F12_invite_copy",
+      "status": "PASS",
+      "seconds": 0.1002,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_ui.UITests.test_F14_bad_input_stays_in_lobby",
+      "status": "PASS",
+      "seconds": 0.0731,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_ui.UITests.test_F23_removes_tile",
+      "status": "PASS",
+      "seconds": 0.0984,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_ui.UITests.test_F34_grid_does_not_reserve_inactive_rows",
+      "status": "PASS",
+      "seconds": 0.0942,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_ui.UITests.test_F53_chat_is_literal",
+      "status": "PASS",
+      "seconds": 0.0861,
+      "detail": ""
+    },
+    {
+      "test": "tests.test_ui.UITests.test_F71_leave_resets_members",
+      "status": "PASS",
+      "seconds": 0.1013,
+      "detail": ""
+    }
+  ],
+  "scope": "Localhost socket, protocol, decoder and Tk tests. No physical camera/mic or three-device validation."
+}

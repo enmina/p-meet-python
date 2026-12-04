@@ -1,0 +1,13 @@
+scenario,requirement,devices,status,measured_value,notes
+three_device_join,F1.1_F2.1,3,NOT_RUN,,Record actual IPs and OS versions
+four_person_audio_video,F3.1_F3.2,4,NOT_RUN,,Check real capture playback and intelligibility
+missing_camera_or_permission,F3.3,1,NOT_RUN,,Verify avatar and continuing chat
+self_preview,F3.5,1,NOT_RUN,,Verify live local camera preview
+mic_camera_toggle,F4.1_F4.2,3,NOT_RUN,,Observe state and capture from other device
+screen_start_stop,F6.1_F6.2_F6.3,3,NOT_RUN,,Verify screen and return to previous camera state
+leave_releases_hardware,F7.1,1,NOT_RUN,,Verify physical mic camera indicators stop
+disconnect_reconnect,F7.2_F7.3,3,NOT_RUN,,Measure disappearance and reconnection time
+pcap_signaling,phase3,3,NOT_RUN,,Add real pcapng and screenshot
+pcap_media,phase3,3,NOT_RUN,,Measure actual throughput
+pcap_reconnect,phase3,3,NOT_RUN,,Show new TCP and UDP registration
+impaired_network,phase3,3,NOT_RUN,,Compare baseline delay loss bandwidth
