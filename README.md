@@ -1,4 +1,42 @@
-# P-Meet — پروژه جلسه آنلاین با پایتون
+# P-Meet — Python meeting system
+
+A desktop meeting application written in Python: a custom asyncio server,
+TCP control/chat, an authenticated UDP media relay, and a Tkinter client.
+Includes room management, JPEG video, PCM audio, screen sharing and automatic
+reconnection. All meeting traffic passes through the server.
+
+Built as an educational networking project for trusted local networks.
+UDP media is not encrypted. Physical three-device camera/microphone validation
+and real packet captures remain to be completed; the included report covers
+60 automated local tests. See [architecture](docs/ARCHITECTURE.md),
+[protocol](docs/PROTOCOL.md), [test results](docs/test-results.md), and
+[contributing](CONTRIBUTING.md). Documentation below is in Persian.
+
+**License:** [MIT](LICENSE) · **Maintainer:** [enmina](https://github.com/enmina)
+
+## Quick start
+
+Requires Python 3.11–3.14 with Tkinter. Run from the repository root:
+
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements.txt
+python -m pmeet.server --host 0.0.0.0
+```
+
+In a second terminal, start the desktop client using the environment's Python:
+
+```bash
+# Windows: .venv\Scripts\python.exe -m pmeet.client --host 127.0.0.1
+.venv/bin/python -m pmeet.client --host 127.0.0.1
+```
+
+For another device, replace `127.0.0.1` with the server's reachable LAN address.
+Choose a display name and shared room code. Microphone and camera start off.
+Windows shortcuts and full installation instructions follow below.
+
+## راهنمای فارسی
 
 سرور و کلاینت این پروژه هر دو با Python نوشته شده‌اند. کلاینت دسکتاپ از Tkinter استفاده می‌کند. کنترل و چت روی TCP و صدا، تصویر و اشتراک صفحه روی UDP منتقل می‌شوند. تمام ترافیک جلسه از سرور نوشته‌شده در همین پروژه عبور می‌کند؛ کلاینت‌ها هیچ اتصال مستقیمی به یکدیگر ندارند.
 

@@ -1,6 +1,14 @@
 __pycache__/
 *.py[cod]
 .venv/
+.idea/
+.run/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.DS_Store
 *.log
 captures/*.pcap*
 !captures/README.md
